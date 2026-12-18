@@ -1,5 +1,4 @@
-
-# Assistive Haptic Headband
+### [Assistive Haptic Headband](https://github.com/Devaughn-Henry/Assistive-Haptic-Headband)
 
 A wearable obstacle detection system using time-of-flight sensors and directional haptic feedback for individuals with visual impairments.
 
